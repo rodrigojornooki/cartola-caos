@@ -25,7 +25,7 @@ struct cartolaApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            JogadoresView()
         }
         .modelContainer(sharedModelContainer)
     }
